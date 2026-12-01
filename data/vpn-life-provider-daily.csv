@@ -1,15 +1,11 @@
 date,vpn,metric,value
 2026-08-26,mullvad,locations,91
 2026-08-26,mullvad,servers,589
-2026-08-26,nordvpn,locations,224
-2026-08-26,nordvpn,servers,8434
 2026-08-26,private-internet-access,locations,189
 2026-08-26,surfshark,locations,142
 2026-08-26,windscribe,locations,74
 2026-08-27,mullvad,locations,91
 2026-08-27,mullvad,servers,569
-2026-08-27,nordvpn,locations,224
-2026-08-27,nordvpn,servers,8250
 2026-08-27,private-internet-access,locations,189
 2026-08-27,surfshark,locations,142
 2026-08-27,windscribe,locations,74
@@ -18,8 +14,6 @@ date,vpn,metric,value
 2026-08-28,expressvpn,locations,213
 2026-08-28,mullvad,locations,91
 2026-08-28,mullvad,servers,569
-2026-08-28,nordvpn,locations,224
-2026-08-28,nordvpn,servers,8235
 2026-08-28,private-internet-access,locations,189
 2026-08-28,surfshark,locations,142
 2026-08-28,windscribe,locations,74
@@ -28,8 +22,6 @@ date,vpn,metric,value
 2026-08-29,expressvpn,locations,213
 2026-08-29,mullvad,locations,91
 2026-08-29,mullvad,servers,569
-2026-08-29,nordvpn,locations,224
-2026-08-29,nordvpn,servers,8236
 2026-08-29,private-internet-access,locations,189
 2026-08-29,surfshark,locations,142
 2026-08-29,windscribe,locations,74
@@ -38,8 +30,6 @@ date,vpn,metric,value
 2026-08-30,expressvpn,locations,213
 2026-08-30,mullvad,locations,91
 2026-08-30,mullvad,servers,569
-2026-08-30,nordvpn,locations,224
-2026-08-30,nordvpn,servers,8235
 2026-08-30,private-internet-access,locations,189
 2026-08-30,surfshark,locations,142
 2026-08-30,windscribe,locations,74
@@ -48,8 +38,6 @@ date,vpn,metric,value
 2026-08-31,expressvpn,locations,213
 2026-08-31,mullvad,locations,91
 2026-08-31,mullvad,servers,569
-2026-08-31,nordvpn,locations,224
-2026-08-31,nordvpn,servers,8249
 2026-08-31,private-internet-access,locations,189
 2026-08-31,surfshark,locations,142
 2026-08-31,windscribe,locations,74
@@ -58,8 +46,6 @@ date,vpn,metric,value
 2026-09-01,expressvpn,locations,213
 2026-09-01,mullvad,locations,91
 2026-09-01,mullvad,servers,569
-2026-09-01,nordvpn,locations,224
-2026-09-01,nordvpn,servers,8163
 2026-09-01,private-internet-access,locations,189
 2026-09-01,surfshark,locations,142
 2026-09-01,windscribe,locations,74
@@ -68,8 +54,6 @@ date,vpn,metric,value
 2026-09-02,expressvpn,locations,213
 2026-09-02,mullvad,locations,91
 2026-09-02,mullvad,servers,569
-2026-09-02,nordvpn,locations,224
-2026-09-02,nordvpn,servers,8112
 2026-09-02,private-internet-access,locations,187
 2026-09-02,surfshark,locations,142
 2026-09-02,windscribe,locations,74
@@ -78,8 +62,6 @@ date,vpn,metric,value
 2026-09-03,expressvpn,locations,213
 2026-09-03,mullvad,locations,91
 2026-09-03,mullvad,servers,569
-2026-09-03,nordvpn,locations,224
-2026-09-03,nordvpn,servers,8108
 2026-09-03,private-internet-access,locations,189
 2026-09-03,surfshark,locations,142
 2026-09-03,windscribe,locations,74
@@ -88,8 +70,6 @@ date,vpn,metric,value
 2026-09-04,expressvpn,locations,213
 2026-09-04,mullvad,locations,91
 2026-09-04,mullvad,servers,569
-2026-09-04,nordvpn,locations,224
-2026-09-04,nordvpn,servers,8041
 2026-09-04,private-internet-access,locations,190
 2026-09-04,surfshark,locations,142
 2026-09-04,windscribe,locations,74
@@ -98,8 +78,6 @@ date,vpn,metric,value
 2026-09-05,expressvpn,locations,213
 2026-09-05,mullvad,locations,91
 2026-09-05,mullvad,servers,569
-2026-09-05,nordvpn,locations,224
-2026-09-05,nordvpn,servers,8040
 2026-09-05,private-internet-access,locations,190
 2026-09-05,surfshark,locations,142
 2026-09-05,windscribe,locations,74
@@ -108,8 +86,6 @@ date,vpn,metric,value
 2026-09-06,expressvpn,locations,213
 2026-09-06,mullvad,locations,91
 2026-09-06,mullvad,servers,569
-2026-09-06,nordvpn,locations,224
-2026-09-06,nordvpn,servers,8035
 2026-09-06,private-internet-access,locations,190
 2026-09-06,surfshark,locations,142
 2026-09-06,windscribe,locations,74
@@ -118,8 +94,6 @@ date,vpn,metric,value
 2026-09-07,expressvpn,locations,213
 2026-09-07,mullvad,locations,91
 2026-09-07,mullvad,servers,569
-2026-09-07,nordvpn,locations,224
-2026-09-07,nordvpn,servers,8036
 2026-09-07,private-internet-access,locations,188
 2026-09-07,surfshark,locations,142
 2026-09-07,windscribe,locations,74
@@ -128,8 +102,6 @@ date,vpn,metric,value
 2026-09-08,expressvpn,locations,213
 2026-09-08,mullvad,locations,91
 2026-09-08,mullvad,servers,569
-2026-09-08,nordvpn,locations,224
-2026-09-08,nordvpn,servers,8047
 2026-09-08,private-internet-access,locations,190
 2026-09-08,surfshark,locations,142
 2026-09-08,windscribe,locations,74
@@ -138,8 +110,6 @@ date,vpn,metric,value
 2026-09-09,expressvpn,locations,213
 2026-09-09,mullvad,locations,91
 2026-09-09,mullvad,servers,563
-2026-09-09,nordvpn,locations,225
-2026-09-09,nordvpn,servers,8057
 2026-09-09,private-internet-access,locations,188
 2026-09-09,surfshark,locations,142
 2026-09-09,windscribe,locations,74
@@ -148,8 +118,6 @@ date,vpn,metric,value
 2026-09-10,expressvpn,locations,213
 2026-09-10,mullvad,locations,91
 2026-09-10,mullvad,servers,563
-2026-09-10,nordvpn,locations,225
-2026-09-10,nordvpn,servers,8057
 2026-09-10,private-internet-access,locations,190
 2026-09-10,surfshark,locations,142
 2026-09-10,windscribe,locations,73
@@ -158,8 +126,6 @@ date,vpn,metric,value
 2026-09-11,expressvpn,locations,213
 2026-09-11,mullvad,locations,91
 2026-09-11,mullvad,servers,563
-2026-09-11,nordvpn,locations,225
-2026-09-11,nordvpn,servers,8050
 2026-09-11,private-internet-access,locations,189
 2026-09-11,surfshark,locations,142
 2026-09-11,windscribe,locations,74
@@ -168,8 +134,6 @@ date,vpn,metric,value
 2026-09-12,expressvpn,locations,213
 2026-09-12,mullvad,locations,91
 2026-09-12,mullvad,servers,563
-2026-09-12,nordvpn,locations,225
-2026-09-12,nordvpn,servers,8016
 2026-09-12,private-internet-access,locations,188
 2026-09-12,surfshark,locations,142
 2026-09-12,windscribe,locations,73
@@ -178,8 +142,6 @@ date,vpn,metric,value
 2026-09-13,expressvpn,locations,213
 2026-09-13,mullvad,locations,91
 2026-09-13,mullvad,servers,563
-2026-09-13,nordvpn,locations,225
-2026-09-13,nordvpn,servers,8045
 2026-09-13,private-internet-access,locations,190
 2026-09-13,surfshark,locations,142
 2026-09-13,windscribe,locations,73
@@ -188,8 +150,6 @@ date,vpn,metric,value
 2026-09-14,expressvpn,locations,213
 2026-09-14,mullvad,locations,91
 2026-09-14,mullvad,servers,563
-2026-09-14,nordvpn,locations,225
-2026-09-14,nordvpn,servers,8046
 2026-09-14,private-internet-access,locations,190
 2026-09-14,surfshark,locations,142
 2026-09-14,windscribe,locations,73
@@ -198,8 +158,6 @@ date,vpn,metric,value
 2026-09-15,expressvpn,locations,213
 2026-09-15,mullvad,locations,91
 2026-09-15,mullvad,servers,563
-2026-09-15,nordvpn,locations,225
-2026-09-15,nordvpn,servers,8038
 2026-09-15,private-internet-access,locations,190
 2026-09-15,surfshark,locations,142
 2026-09-15,windscribe,locations,73
@@ -208,8 +166,6 @@ date,vpn,metric,value
 2026-09-16,expressvpn,locations,213
 2026-09-16,mullvad,locations,91
 2026-09-16,mullvad,servers,565
-2026-09-16,nordvpn,locations,225
-2026-09-16,nordvpn,servers,8010
 2026-09-16,private-internet-access,locations,190
 2026-09-16,surfshark,locations,142
 2026-09-16,windscribe,locations,73
@@ -218,8 +174,6 @@ date,vpn,metric,value
 2026-09-17,expressvpn,locations,213
 2026-09-17,mullvad,locations,91
 2026-09-17,mullvad,servers,563
-2026-09-17,nordvpn,locations,225
-2026-09-17,nordvpn,servers,7988
 2026-09-17,private-internet-access,locations,190
 2026-09-17,surfshark,locations,142
 2026-09-17,windscribe,locations,75
@@ -228,8 +182,6 @@ date,vpn,metric,value
 2026-09-18,expressvpn,locations,213
 2026-09-18,mullvad,locations,91
 2026-09-18,mullvad,servers,563
-2026-09-18,nordvpn,locations,225
-2026-09-18,nordvpn,servers,7895
 2026-09-18,private-internet-access,locations,190
 2026-09-18,surfshark,locations,142
 2026-09-18,windscribe,locations,75
@@ -238,8 +190,6 @@ date,vpn,metric,value
 2026-09-19,expressvpn,locations,213
 2026-09-19,mullvad,locations,91
 2026-09-19,mullvad,servers,563
-2026-09-19,nordvpn,locations,225
-2026-09-19,nordvpn,servers,7893
 2026-09-19,private-internet-access,locations,190
 2026-09-19,surfshark,locations,142
 2026-09-19,windscribe,locations,75
@@ -248,8 +198,6 @@ date,vpn,metric,value
 2026-09-20,expressvpn,locations,213
 2026-09-20,mullvad,locations,91
 2026-09-20,mullvad,servers,563
-2026-09-20,nordvpn,locations,225
-2026-09-20,nordvpn,servers,7894
 2026-09-20,private-internet-access,locations,190
 2026-09-20,surfshark,locations,142
 2026-09-20,windscribe,locations,75
@@ -258,8 +206,6 @@ date,vpn,metric,value
 2026-09-21,expressvpn,locations,213
 2026-09-21,mullvad,locations,91
 2026-09-21,mullvad,servers,563
-2026-09-21,nordvpn,locations,225
-2026-09-21,nordvpn,servers,7892
 2026-09-21,private-internet-access,locations,189
 2026-09-21,surfshark,locations,142
 2026-09-21,windscribe,locations,75
@@ -268,8 +214,6 @@ date,vpn,metric,value
 2026-09-22,expressvpn,locations,213
 2026-09-22,mullvad,locations,91
 2026-09-22,mullvad,servers,563
-2026-09-22,nordvpn,locations,225
-2026-09-22,nordvpn,servers,7830
 2026-09-22,private-internet-access,locations,190
 2026-09-22,surfshark,locations,142
 2026-09-22,windscribe,locations,75
@@ -278,8 +222,6 @@ date,vpn,metric,value
 2026-09-23,expressvpn,locations,213
 2026-09-23,mullvad,locations,91
 2026-09-23,mullvad,servers,566
-2026-09-23,nordvpn,locations,225
-2026-09-23,nordvpn,servers,7827
 2026-09-23,private-internet-access,locations,205
 2026-09-23,surfshark,locations,142
 2026-09-23,windscribe,locations,75
@@ -288,8 +230,6 @@ date,vpn,metric,value
 2026-09-24,expressvpn,locations,213
 2026-09-24,mullvad,locations,91
 2026-09-24,mullvad,servers,566
-2026-09-24,nordvpn,locations,225
-2026-09-24,nordvpn,servers,7819
 2026-09-24,private-internet-access,locations,204
 2026-09-24,surfshark,locations,142
 2026-09-24,windscribe,locations,75
@@ -298,8 +238,6 @@ date,vpn,metric,value
 2026-09-25,expressvpn,locations,213
 2026-09-25,mullvad,locations,91
 2026-09-25,mullvad,servers,566
-2026-09-25,nordvpn,locations,225
-2026-09-25,nordvpn,servers,7671
 2026-09-25,private-internet-access,locations,205
 2026-09-25,surfshark,locations,142
 2026-09-25,windscribe,locations,75
@@ -308,8 +246,6 @@ date,vpn,metric,value
 2026-09-26,expressvpn,locations,213
 2026-09-26,mullvad,locations,91
 2026-09-26,mullvad,servers,566
-2026-09-26,nordvpn,locations,225
-2026-09-26,nordvpn,servers,7672
 2026-09-26,private-internet-access,locations,205
 2026-09-26,surfshark,locations,142
 2026-09-26,windscribe,locations,75
@@ -318,8 +254,6 @@ date,vpn,metric,value
 2026-09-27,expressvpn,locations,213
 2026-09-27,mullvad,locations,91
 2026-09-27,mullvad,servers,566
-2026-09-27,nordvpn,locations,225
-2026-09-27,nordvpn,servers,7671
 2026-09-27,private-internet-access,locations,202
 2026-09-27,surfshark,locations,142
 2026-09-27,windscribe,locations,75
@@ -328,8 +262,6 @@ date,vpn,metric,value
 2026-09-28,expressvpn,locations,213
 2026-09-28,mullvad,locations,91
 2026-09-28,mullvad,servers,566
-2026-09-28,nordvpn,locations,225
-2026-09-28,nordvpn,servers,7491
 2026-09-28,private-internet-access,locations,204
 2026-09-28,surfshark,locations,142
 2026-09-28,windscribe,locations,75
@@ -338,8 +270,6 @@ date,vpn,metric,value
 2026-09-29,expressvpn,locations,213
 2026-09-29,mullvad,locations,91
 2026-09-29,mullvad,servers,566
-2026-09-29,nordvpn,locations,225
-2026-09-29,nordvpn,servers,7451
 2026-09-29,private-internet-access,locations,205
 2026-09-29,surfshark,locations,142
 2026-09-29,windscribe,locations,75
@@ -348,8 +278,6 @@ date,vpn,metric,value
 2026-09-30,expressvpn,locations,213
 2026-09-30,mullvad,locations,91
 2026-09-30,mullvad,servers,566
-2026-09-30,nordvpn,locations,225
-2026-09-30,nordvpn,servers,7321
 2026-09-30,private-internet-access,locations,202
 2026-09-30,surfshark,locations,142
 2026-09-30,windscribe,locations,75
@@ -358,8 +286,6 @@ date,vpn,metric,value
 2026-10-01,expressvpn,locations,213
 2026-10-01,mullvad,locations,91
 2026-10-01,mullvad,servers,566
-2026-10-01,nordvpn,locations,225
-2026-10-01,nordvpn,servers,7177
 2026-10-01,private-internet-access,locations,205
 2026-10-01,surfshark,locations,142
 2026-10-01,windscribe,locations,75
@@ -368,8 +294,6 @@ date,vpn,metric,value
 2026-10-02,expressvpn,locations,213
 2026-10-02,mullvad,locations,91
 2026-10-02,mullvad,servers,566
-2026-10-02,nordvpn,locations,225
-2026-10-02,nordvpn,servers,7176
 2026-10-02,private-internet-access,locations,205
 2026-10-02,surfshark,locations,142
 2026-10-02,windscribe,locations,75
@@ -378,8 +302,6 @@ date,vpn,metric,value
 2026-10-03,expressvpn,locations,213
 2026-10-03,mullvad,locations,91
 2026-10-03,mullvad,servers,566
-2026-10-03,nordvpn,locations,225
-2026-10-03,nordvpn,servers,7177
 2026-10-03,private-internet-access,locations,205
 2026-10-03,surfshark,locations,142
 2026-10-03,windscribe,locations,75
@@ -388,8 +310,6 @@ date,vpn,metric,value
 2026-10-04,expressvpn,locations,213
 2026-10-04,mullvad,locations,91
 2026-10-04,mullvad,servers,566
-2026-10-04,nordvpn,locations,225
-2026-10-04,nordvpn,servers,7174
 2026-10-04,private-internet-access,locations,205
 2026-10-04,surfshark,locations,142
 2026-10-04,windscribe,locations,75
@@ -398,8 +318,6 @@ date,vpn,metric,value
 2026-10-05,expressvpn,locations,213
 2026-10-05,mullvad,locations,91
 2026-10-05,mullvad,servers,566
-2026-10-05,nordvpn,locations,225
-2026-10-05,nordvpn,servers,7126
 2026-10-05,private-internet-access,locations,197
 2026-10-05,surfshark,locations,141
 2026-10-05,windscribe,locations,74
@@ -408,8 +326,6 @@ date,vpn,metric,value
 2026-10-06,expressvpn,locations,213
 2026-10-06,mullvad,locations,91
 2026-10-06,mullvad,servers,566
-2026-10-06,nordvpn,locations,225
-2026-10-06,nordvpn,servers,7165
 2026-10-06,private-internet-access,locations,203
 2026-10-06,surfshark,locations,142
 2026-10-06,windscribe,locations,74
@@ -418,8 +334,6 @@ date,vpn,metric,value
 2026-10-07,expressvpn,locations,213
 2026-10-07,mullvad,locations,91
 2026-10-07,mullvad,servers,566
-2026-10-07,nordvpn,locations,225
-2026-10-07,nordvpn,servers,7147
 2026-10-07,private-internet-access,locations,204
 2026-10-07,surfshark,locations,142
 2026-10-07,windscribe,locations,74
@@ -428,8 +342,6 @@ date,vpn,metric,value
 2026-10-08,expressvpn,locations,213
 2026-10-08,mullvad,locations,91
 2026-10-08,mullvad,servers,566
-2026-10-08,nordvpn,locations,225
-2026-10-08,nordvpn,servers,7124
 2026-10-08,private-internet-access,locations,204
 2026-10-08,surfshark,locations,142
 2026-10-08,windscribe,locations,75
@@ -438,8 +350,6 @@ date,vpn,metric,value
 2026-10-09,expressvpn,locations,213
 2026-10-09,mullvad,locations,91
 2026-10-09,mullvad,servers,566
-2026-10-09,nordvpn,locations,225
-2026-10-09,nordvpn,servers,7122
 2026-10-09,private-internet-access,locations,204
 2026-10-09,surfshark,locations,142
 2026-10-09,windscribe,locations,75
@@ -448,8 +358,6 @@ date,vpn,metric,value
 2026-10-10,expressvpn,locations,213
 2026-10-10,mullvad,locations,91
 2026-10-10,mullvad,servers,566
-2026-10-10,nordvpn,locations,225
-2026-10-10,nordvpn,servers,7120
 2026-10-10,private-internet-access,locations,204
 2026-10-10,surfshark,locations,142
 2026-10-10,windscribe,locations,75
@@ -458,8 +366,6 @@ date,vpn,metric,value
 2026-10-11,expressvpn,locations,213
 2026-10-11,mullvad,locations,91
 2026-10-11,mullvad,servers,566
-2026-10-11,nordvpn,locations,225
-2026-10-11,nordvpn,servers,7115
 2026-10-11,private-internet-access,locations,201
 2026-10-11,surfshark,locations,142
 2026-10-11,windscribe,locations,75
@@ -468,8 +374,6 @@ date,vpn,metric,value
 2026-10-12,expressvpn,locations,213
 2026-10-12,mullvad,locations,91
 2026-10-12,mullvad,servers,566
-2026-10-12,nordvpn,locations,225
-2026-10-12,nordvpn,servers,7136
 2026-10-12,private-internet-access,locations,201
 2026-10-12,surfshark,locations,142
 2026-10-12,windscribe,locations,75
@@ -478,8 +382,6 @@ date,vpn,metric,value
 2026-10-13,expressvpn,locations,213
 2026-10-13,mullvad,locations,91
 2026-10-13,mullvad,servers,566
-2026-10-13,nordvpn,locations,225
-2026-10-13,nordvpn,servers,7126
 2026-10-13,private-internet-access,locations,204
 2026-10-13,surfshark,locations,142
 2026-10-13,windscribe,locations,75
@@ -488,8 +390,6 @@ date,vpn,metric,value
 2026-10-14,expressvpn,locations,213
 2026-10-14,mullvad,locations,91
 2026-10-14,mullvad,servers,566
-2026-10-14,nordvpn,locations,225
-2026-10-14,nordvpn,servers,7105
 2026-10-14,private-internet-access,locations,214
 2026-10-14,surfshark,locations,142
 2026-10-14,windscribe,locations,74
@@ -498,8 +398,6 @@ date,vpn,metric,value
 2026-10-15,expressvpn,locations,213
 2026-10-15,mullvad,locations,91
 2026-10-15,mullvad,servers,566
-2026-10-15,nordvpn,locations,225
-2026-10-15,nordvpn,servers,7176
 2026-10-15,private-internet-access,locations,214
 2026-10-15,surfshark,locations,142
 2026-10-15,windscribe,locations,75
@@ -508,8 +406,6 @@ date,vpn,metric,value
 2026-10-16,expressvpn,locations,213
 2026-10-16,mullvad,locations,91
 2026-10-16,mullvad,servers,566
-2026-10-16,nordvpn,locations,225
-2026-10-16,nordvpn,servers,7223
 2026-10-16,private-internet-access,locations,214
 2026-10-16,surfshark,locations,142
 2026-10-16,windscribe,locations,75
@@ -518,8 +414,6 @@ date,vpn,metric,value
 2026-10-17,expressvpn,locations,213
 2026-10-17,mullvad,locations,91
 2026-10-17,mullvad,servers,566
-2026-10-17,nordvpn,locations,225
-2026-10-17,nordvpn,servers,7223
 2026-10-17,private-internet-access,locations,214
 2026-10-17,surfshark,locations,142
 2026-10-17,windscribe,locations,75
@@ -528,8 +422,6 @@ date,vpn,metric,value
 2026-10-18,expressvpn,locations,213
 2026-10-18,mullvad,locations,91
 2026-10-18,mullvad,servers,566
-2026-10-18,nordvpn,locations,225
-2026-10-18,nordvpn,servers,7220
 2026-10-18,private-internet-access,locations,211
 2026-10-18,surfshark,locations,142
 2026-10-18,windscribe,locations,75
@@ -538,8 +430,6 @@ date,vpn,metric,value
 2026-10-19,expressvpn,locations,213
 2026-10-19,mullvad,locations,91
 2026-10-19,mullvad,servers,566
-2026-10-19,nordvpn,locations,225
-2026-10-19,nordvpn,servers,7198
 2026-10-19,private-internet-access,locations,208
 2026-10-19,surfshark,locations,142
 2026-10-19,windscribe,locations,75
@@ -548,8 +438,6 @@ date,vpn,metric,value
 2026-10-20,expressvpn,locations,213
 2026-10-20,mullvad,locations,91
 2026-10-20,mullvad,servers,566
-2026-10-20,nordvpn,locations,225
-2026-10-20,nordvpn,servers,7193
 2026-10-20,private-internet-access,locations,215
 2026-10-20,surfshark,locations,142
 2026-10-20,windscribe,locations,75
@@ -558,8 +446,6 @@ date,vpn,metric,value
 2026-10-21,expressvpn,locations,213
 2026-10-21,mullvad,locations,91
 2026-10-21,mullvad,servers,566
-2026-10-21,nordvpn,locations,225
-2026-10-21,nordvpn,servers,7198
 2026-10-21,private-internet-access,locations,215
 2026-10-21,surfshark,locations,142
 2026-10-21,windscribe,locations,75
@@ -568,8 +454,6 @@ date,vpn,metric,value
 2026-10-22,expressvpn,locations,213
 2026-10-22,mullvad,locations,91
 2026-10-22,mullvad,servers,566
-2026-10-22,nordvpn,locations,225
-2026-10-22,nordvpn,servers,7202
 2026-10-22,private-internet-access,locations,215
 2026-10-22,surfshark,locations,142
 2026-10-22,windscribe,locations,75
@@ -578,8 +462,6 @@ date,vpn,metric,value
 2026-10-23,expressvpn,locations,213
 2026-10-23,mullvad,locations,91
 2026-10-23,mullvad,servers,566
-2026-10-23,nordvpn,locations,225
-2026-10-23,nordvpn,servers,7202
 2026-10-23,private-internet-access,locations,212
 2026-10-23,surfshark,locations,142
 2026-10-23,windscribe,locations,75
@@ -588,8 +470,6 @@ date,vpn,metric,value
 2026-10-24,expressvpn,locations,213
 2026-10-24,mullvad,locations,91
 2026-10-24,mullvad,servers,566
-2026-10-24,nordvpn,locations,225
-2026-10-24,nordvpn,servers,7200
 2026-10-24,private-internet-access,locations,215
 2026-10-24,surfshark,locations,142
 2026-10-24,windscribe,locations,75
@@ -598,8 +478,6 @@ date,vpn,metric,value
 2026-10-25,expressvpn,locations,213
 2026-10-25,mullvad,locations,91
 2026-10-25,mullvad,servers,566
-2026-10-25,nordvpn,locations,225
-2026-10-25,nordvpn,servers,7198
 2026-10-25,private-internet-access,locations,215
 2026-10-25,surfshark,locations,142
 2026-10-25,windscribe,locations,75
@@ -608,8 +486,6 @@ date,vpn,metric,value
 2026-10-26,expressvpn,locations,213
 2026-10-26,mullvad,locations,91
 2026-10-26,mullvad,servers,566
-2026-10-26,nordvpn,locations,225
-2026-10-26,nordvpn,servers,7239
 2026-10-26,private-internet-access,locations,205
 2026-10-26,surfshark,locations,141
 2026-10-26,windscribe,locations,75
@@ -618,8 +494,6 @@ date,vpn,metric,value
 2026-10-27,expressvpn,locations,213
 2026-10-27,mullvad,locations,91
 2026-10-27,mullvad,servers,566
-2026-10-27,nordvpn,locations,225
-2026-10-27,nordvpn,servers,7238
 2026-10-27,private-internet-access,locations,215
 2026-10-27,surfshark,locations,140
 2026-10-27,windscribe,locations,75
@@ -627,8 +501,6 @@ date,vpn,metric,value
 2026-10-29,cyberghost,servers,9606
 2026-10-29,mullvad,locations,91
 2026-10-29,mullvad,servers,566
-2026-10-29,nordvpn,locations,224
-2026-10-29,nordvpn,servers,7213
 2026-10-29,private-internet-access,locations,215
 2026-10-29,surfshark,locations,141
 2026-10-29,windscribe,locations,75
@@ -637,8 +509,6 @@ date,vpn,metric,value
 2026-10-30,expressvpn,locations,213
 2026-10-30,mullvad,locations,91
 2026-10-30,mullvad,servers,566
-2026-10-30,nordvpn,locations,225
-2026-10-30,nordvpn,servers,7236
 2026-10-30,private-internet-access,locations,215
 2026-10-30,surfshark,locations,142
 2026-10-30,windscribe,locations,75
@@ -647,8 +517,6 @@ date,vpn,metric,value
 2026-10-31,expressvpn,locations,213
 2026-10-31,mullvad,locations,91
 2026-10-31,mullvad,servers,566
-2026-10-31,nordvpn,locations,225
-2026-10-31,nordvpn,servers,7235
 2026-10-31,private-internet-access,locations,215
 2026-10-31,surfshark,locations,142
 2026-10-31,windscribe,locations,74
@@ -657,8 +525,6 @@ date,vpn,metric,value
 2026-11-01,expressvpn,locations,213
 2026-11-01,mullvad,locations,91
 2026-11-01,mullvad,servers,566
-2026-11-01,nordvpn,locations,225
-2026-11-01,nordvpn,servers,7229
 2026-11-01,private-internet-access,locations,215
 2026-11-01,surfshark,locations,142
 2026-11-01,windscribe,locations,75
@@ -667,8 +533,6 @@ date,vpn,metric,value
 2026-11-02,expressvpn,locations,213
 2026-11-02,mullvad,locations,91
 2026-11-02,mullvad,servers,566
-2026-11-02,nordvpn,locations,225
-2026-11-02,nordvpn,servers,7226
 2026-11-02,private-internet-access,locations,214
 2026-11-02,surfshark,locations,142
 2026-11-02,windscribe,locations,75
@@ -677,8 +541,6 @@ date,vpn,metric,value
 2026-11-04,expressvpn,locations,213
 2026-11-04,mullvad,locations,91
 2026-11-04,mullvad,servers,566
-2026-11-04,nordvpn,locations,225
-2026-11-04,nordvpn,servers,7091
 2026-11-04,private-internet-access,locations,215
 2026-11-04,surfshark,locations,142
 2026-11-04,windscribe,locations,75
@@ -687,8 +549,6 @@ date,vpn,metric,value
 2026-11-05,expressvpn,locations,213
 2026-11-05,mullvad,locations,91
 2026-11-05,mullvad,servers,566
-2026-11-05,nordvpn,locations,225
-2026-11-05,nordvpn,servers,7072
 2026-11-05,private-internet-access,locations,209
 2026-11-05,surfshark,locations,142
 2026-11-05,windscribe,locations,75
@@ -697,8 +557,6 @@ date,vpn,metric,value
 2026-11-06,expressvpn,locations,213
 2026-11-06,mullvad,locations,91
 2026-11-06,mullvad,servers,566
-2026-11-06,nordvpn,locations,225
-2026-11-06,nordvpn,servers,7068
 2026-11-06,private-internet-access,locations,212
 2026-11-06,surfshark,locations,142
 2026-11-06,windscribe,locations,75
@@ -713,8 +571,6 @@ date,vpn,metric,value
 2026-11-09,expressvpn,locations,213
 2026-11-09,mullvad,locations,91
 2026-11-09,mullvad,servers,570
-2026-11-09,nordvpn,locations,225
-2026-11-09,nordvpn,servers,7032
 2026-11-09,private-internet-access,locations,215
 2026-11-09,surfshark,locations,142
 2026-11-09,windscribe,locations,75
@@ -723,8 +579,6 @@ date,vpn,metric,value
 2026-11-11,expressvpn,locations,213
 2026-11-11,mullvad,locations,91
 2026-11-11,mullvad,servers,570
-2026-11-11,nordvpn,locations,225
-2026-11-11,nordvpn,servers,7060
 2026-11-11,private-internet-access,locations,212
 2026-11-11,surfshark,locations,142
 2026-11-11,windscribe,locations,75
@@ -733,8 +587,6 @@ date,vpn,metric,value
 2026-11-12,expressvpn,locations,213
 2026-11-12,mullvad,locations,91
 2026-11-12,mullvad,servers,570
-2026-11-12,nordvpn,locations,225
-2026-11-12,nordvpn,servers,7045
 2026-11-12,private-internet-access,locations,215
 2026-11-12,surfshark,locations,142
 2026-11-12,windscribe,locations,75
@@ -743,8 +595,6 @@ date,vpn,metric,value
 2026-11-13,expressvpn,locations,213
 2026-11-13,mullvad,locations,91
 2026-11-13,mullvad,servers,570
-2026-11-13,nordvpn,locations,225
-2026-11-13,nordvpn,servers,7035
 2026-11-13,private-internet-access,locations,215
 2026-11-13,surfshark,locations,142
 2026-11-13,windscribe,locations,75
@@ -760,8 +610,6 @@ date,vpn,metric,value
 2026-11-16,expressvpn,locations,213
 2026-11-16,mullvad,locations,91
 2026-11-16,mullvad,servers,570
-2026-11-16,nordvpn,locations,225
-2026-11-16,nordvpn,servers,6919
 2026-11-16,private-internet-access,locations,215
 2026-11-16,surfshark,locations,142
 2026-11-16,windscribe,locations,75
@@ -770,8 +618,6 @@ date,vpn,metric,value
 2026-11-17,expressvpn,locations,213
 2026-11-17,mullvad,locations,91
 2026-11-17,mullvad,servers,568
-2026-11-17,nordvpn,locations,225
-2026-11-17,nordvpn,servers,6878
 2026-11-17,private-internet-access,locations,215
 2026-11-17,surfshark,locations,142
 2026-11-17,windscribe,locations,75
@@ -780,8 +626,6 @@ date,vpn,metric,value
 2026-11-18,expressvpn,locations,213
 2026-11-18,mullvad,locations,91
 2026-11-18,mullvad,servers,569
-2026-11-18,nordvpn,locations,225
-2026-11-18,nordvpn,servers,6883
 2026-11-18,private-internet-access,locations,215
 2026-11-18,surfshark,locations,142
 2026-11-18,windscribe,locations,74
@@ -790,8 +634,6 @@ date,vpn,metric,value
 2026-11-19,expressvpn,locations,213
 2026-11-19,mullvad,locations,91
 2026-11-19,mullvad,servers,572
-2026-11-19,nordvpn,locations,225
-2026-11-19,nordvpn,servers,6956
 2026-11-19,private-internet-access,locations,209
 2026-11-19,surfshark,locations,142
 2026-11-19,windscribe,locations,75
@@ -800,8 +642,6 @@ date,vpn,metric,value
 2026-11-20,expressvpn,locations,213
 2026-11-20,mullvad,locations,91
 2026-11-20,mullvad,servers,572
-2026-11-20,nordvpn,locations,224
-2026-11-20,nordvpn,servers,6891
 2026-11-20,private-internet-access,locations,215
 2026-11-20,surfshark,locations,142
 2026-11-20,windscribe,locations,75
@@ -810,8 +650,6 @@ date,vpn,metric,value
 2026-11-21,expressvpn,locations,213
 2026-11-21,mullvad,locations,91
 2026-11-21,mullvad,servers,572
-2026-11-21,nordvpn,locations,224
-2026-11-21,nordvpn,servers,6890
 2026-11-21,private-internet-access,locations,215
 2026-11-21,surfshark,locations,142
 2026-11-21,windscribe,locations,75
@@ -820,8 +658,6 @@ date,vpn,metric,value
 2026-11-22,expressvpn,locations,213
 2026-11-22,mullvad,locations,91
 2026-11-22,mullvad,servers,572
-2026-11-22,nordvpn,locations,224
-2026-11-22,nordvpn,servers,6889
 2026-11-22,private-internet-access,locations,215
 2026-11-22,surfshark,locations,142
 2026-11-22,windscribe,locations,75
@@ -830,8 +666,46 @@ date,vpn,metric,value
 2026-11-23,expressvpn,locations,213
 2026-11-23,mullvad,locations,91
 2026-11-23,mullvad,servers,572
-2026-11-23,nordvpn,locations,225
-2026-11-23,nordvpn,servers,6900
 2026-11-23,private-internet-access,locations,208
 2026-11-23,surfshark,locations,142
 2026-11-23,windscribe,locations,75
+2026-11-24,cyberghost,locations,126
+2026-11-24,cyberghost,servers,9610
+2026-11-24,expressvpn,locations,213
+2026-11-24,mullvad,locations,91
+2026-11-24,mullvad,servers,572
+2026-11-24,private-internet-access,locations,215
+2026-11-24,surfshark,locations,142
+2026-11-24,windscribe,locations,75
+2026-11-25,cyberghost,locations,126
+2026-11-25,cyberghost,servers,9375
+2026-11-25,expressvpn,locations,213
+2026-11-25,mullvad,locations,91
+2026-11-25,mullvad,servers,572
+2026-11-25,private-internet-access,locations,215
+2026-11-25,surfshark,locations,142
+2026-11-25,windscribe,locations,75
+2026-11-27,cyberghost,locations,126
+2026-11-27,cyberghost,servers,9277
+2026-11-27,expressvpn,locations,213
+2026-11-27,mullvad,locations,91
+2026-11-27,mullvad,servers,572
+2026-11-27,private-internet-access,locations,215
+2026-11-27,surfshark,locations,142
+2026-11-27,windscribe,locations,75
+2026-11-28,cyberghost,locations,126
+2026-11-28,cyberghost,servers,9277
+2026-11-28,expressvpn,locations,213
+2026-11-28,mullvad,locations,91
+2026-11-28,mullvad,servers,572
+2026-11-28,private-internet-access,locations,215
+2026-11-28,surfshark,locations,142
+2026-11-28,windscribe,locations,75
+2026-11-29,cyberghost,locations,126
+2026-11-29,cyberghost,servers,9277
+2026-11-29,expressvpn,locations,213
+2026-11-29,mullvad,locations,91
+2026-11-29,mullvad,servers,572
+2026-11-29,private-internet-access,locations,214
+2026-11-29,surfshark,locations,142
+2026-11-29,windscribe,locations,75
