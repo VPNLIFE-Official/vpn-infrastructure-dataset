@@ -1,7 +1,7 @@
 observed_date,vpn,countries,locations,servers,servers_claimed,source_type,source_url
-2026-12-02,cyberghost,100,126,9277,,html,https://www.cyberghostvpn.com/vpn-server
-2026-12-02,expressvpn,113,213,,,html,https://www.expressvpn.com/vpn-server
-2026-12-02,mullvad,50,91,569,,api,https://api.mullvad.net/www/relays/all/
-2026-12-02,private-internet-access,113,214,,,api,https://serverlist.piaservers.net/vpninfo/servers/v6
-2026-12-02,surfshark,100,142,,4500,api,https://api.surfshark.com/v4/server/clusters/generic
-2026-12-02,windscribe,72,75,,,api,https://assets.windscribe.com/serverlist/firefox/1/1
+2026-12-03,cyberghost,100,126,9253,,html,https://www.cyberghostvpn.com/vpn-server
+2026-12-03,expressvpn,113,213,,,html,https://www.expressvpn.com/vpn-server
+2026-12-03,mullvad,50,92,572,,api,https://api.mullvad.net/www/relays/all/
+2026-12-03,private-internet-access,113,215,,,api,https://serverlist.piaservers.net/vpninfo/servers/v6
+2026-12-03,surfshark,100,142,,4500,api,https://api.surfshark.com/v4/server/clusters/generic
+2026-12-03,windscribe,72,75,,,api,https://assets.windscribe.com/serverlist/firefox/1/1
